@@ -2,7 +2,7 @@
 
 An [Agent Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) that gives AI coding assistants such as Claude reliable architecture and implementation guidance for **Salesforce Marketing Cloud Engagement (SFMC)**.
 
-Use it to design, build, review, troubleshoot, and explain SFMC solutions. It covers AMPscript, Server-Side JavaScript (SSJS), SQL Query Activities, CloudPages, Journey Builder, Automation Studio, Data Extensions, the REST and SOAP APIs, WSProxy, and Email and Mobile Studio.
+Use it to design, build, review, troubleshoot, and explain SFMC solutions. It covers AMPscript, Server-Side JavaScript (SSJS), SQL Query Activities, CloudPages, Journey Builder, Automation Studio, Data Extensions, the REST and SOAP APIs, WSProxy, and Email and Mobile Studio. It also covers the Salesforce-hosted MCP Server for Marketing Cloud Engagement: the tools it gives AI assistants, the permission scopes each tool needs, and how to use them safely.
 
 ## Why this exists
 
@@ -32,7 +32,8 @@ sfmc-architecture/
     │                                 technology selection, security, performance, and operations
     ├── 02_Runtimes/                  AMPscript, SSJS, SQL Query Activities, CloudPages
     ├── 03_Channels_and_Orchestration/  Email, mobile messaging, Journey Builder, Automation Studio
-    ├── 04_Integrations/              REST API, SOAP and WSProxy, integration reliability
+    ├── 04_Integrations/              REST API, SOAP and WSProxy, integration reliability,
+    │                                 MCP Server guide and MCP tool catalog
     ├── 05_Data_Architecture/         Contact and subscriber model, Data Extensions, SQL design patterns
     ├── 06_Solution_Patterns/         Personalization, event-driven journeys, scheduled data pipelines,
     │                                 secure data capture, API integrations
@@ -82,6 +83,7 @@ You don't need to call the skill by name. The assistant loads it automatically w
 - "Should this nightly segmentation run as SQL in Automation Studio or in Journey Builder?"
 - "Write a SQL Query Activity that deduplicates contacts by SubscriberKey."
 - "Why does this AMPscript lookup fail at send time but work in preview?"
+- "Which permission scopes does an MCP Server package need if the assistant should only analyze journey performance?"
 
 The skill is scoped to Salesforce Marketing Cloud Engagement. It isn't meant for other email service providers or non-Salesforce email tools.
 

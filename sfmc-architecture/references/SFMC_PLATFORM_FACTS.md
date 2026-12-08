@@ -86,6 +86,7 @@ Examples include:
 * Intelligence Reports
 * REST APIs
 * SOAP APIs
+* MCP Server (Salesforce-hosted, for MCP-capable AI assistants)
 
 Do not assume all features are available everywhere.
 
@@ -107,6 +108,7 @@ Possible contexts include:
 * MobilePush
 * REST Integration
 * SOAP Integration
+* AI Assistant via MCP Server
 
 If the execution context is unknown:
 
@@ -320,6 +322,43 @@ Prefer WSProxy over raw SOAP when operating within SSJS.
 Explain why.
 
 Document limitations.
+
+---
+
+## MCP Server
+
+SFMC includes a Salesforce-hosted Model Context Protocol (MCP) server.
+
+It lets MCP-capable AI assistants, such as Claude Code or Gemini CLI, call predefined SFMC functions called tools.
+
+The MCP server is not an SFMC runtime.
+
+Do not call it from AMPscript, SSJS, SQL, CloudPages, or journeys.
+
+Facts:
+
+* Access is through an Installed Package with an API Integration component of type Public App
+* The package's permission scopes decide which tools can succeed
+* Every tool call issues SFMC API requests and counts against the account's API call limit
+* Endpoints are hosted in the United States and the European Union
+* The servers don't store the data they access
+* Tools are annotated Read-only, Open-world, Destructive, or Asynchronous
+* Salesforce charges nothing extra for the server; the AI provider charges for tokens
+* HTTP 401, 403, and 500 are passed back to the client
+
+Always:
+
+Grant least-privilege scopes
+
+Review the plan before writes
+
+Get human approval for destructive, send, run, and publish actions
+
+Validate generated code against this document
+
+Never assume a tool that isn't annotated Destructive is free of side effects.
+
+See [MCP Server](04_Integrations/MCP_SERVER.md) and [MCP Server Tools](04_Integrations/MCP_SERVER_TOOLS.md).
 
 ---
 
@@ -576,8 +615,11 @@ Example:
 | REST       | Limited | ✓          | ✓       | ✓          | Yes |
 | SOAP       | Limited | ✓          | ✓       | ✓          | Yes |
 | WSProxy    | Limited | ✓          | ✓       | ✓          | No  |
+| MCP Server | No      | No         | No      | No         | AI client only |
 
 Always explain context-specific limitations.
+
+The MCP Server is called from an external AI client. Assets it creates run in their own contexts.
 
 ---
 
@@ -620,6 +662,14 @@ Ignoring retries
 Ignoring rate limits
 
 Using deprecated APIs
+
+Treating MCP Server tools as a production runtime or scheduled integration
+
+Granting broad MCP Installed Package scopes
+
+Running destructive, send, run, or publish MCP tools without human approval
+
+Assuming MCP tool calls don't consume API limits
 
 ---
 
@@ -711,3 +761,5 @@ When multiple valid solutions exist:
 * [Journey Builder Glossary](https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/glossary.html)
 * [Manage Data Extensions](https://help.salesforce.com/s/articleView?id=mktg.mc_cab_create_a_new_data_extension.htm&language=en_US&type=5)
 * [CloudPages Feature FAQ](https://help.salesforce.com/s/articleView?id=005263976&language=en_US&type=1)
+* [Use the MCP Server to Automate Content and Campaign Management](https://developer.salesforce.com/docs/marketing/mce-mcp/guide/mce-mcp.html)
+* [MCP Server Tools for Marketing Cloud Engagement](https://developer.salesforce.com/docs/marketing/mce-mcp/references/mce-mcp-tools/mce-mcp-tools.html)

@@ -43,6 +43,7 @@ This includes, but is not limited to:
 - REST APIs
 - SOAP APIs
 - WSProxy
+- MCP Server and MCP tool reference (tool inventory, required permission scopes, annotations, regional endpoints)
 - Authentication
 - Security
 - Integration guidance

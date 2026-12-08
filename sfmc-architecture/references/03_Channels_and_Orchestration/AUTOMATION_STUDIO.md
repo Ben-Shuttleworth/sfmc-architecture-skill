@@ -22,6 +22,7 @@ An automation is a recoverable pipeline, not an interactive workflow. Use distin
 - [SQL Query Activities Reference](../02_Runtimes/SQL_QUERY_ACTIVITIES_REFERENCE.md)
 - [Scheduled Data Pipelines](../06_Solution_Patterns/SCHEDULED_DATA_PIPELINES.md)
 - [Security, Performance, and Operations](../01_Foundations/SECURITY_PERFORMANCE_AND_OPERATIONS.md)
+- [MCP Server Tools: Automations](../04_Integrations/MCP_SERVER_TOOLS.md#automations)
 
 ## Official References
 

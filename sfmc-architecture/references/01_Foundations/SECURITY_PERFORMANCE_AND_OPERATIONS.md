@@ -11,6 +11,7 @@ Set cross-cutting production requirements for every Salesforce Marketing Cloud E
 - Protect credentials and tokens; never expose secrets in code, URLs, output, or logs.
 - Enforce consent, suppression, retention, and Business Unit access boundaries.
 - Fail closed when authorization, identity, consent, or integrity is uncertain.
+- Give AI assistants connected through the MCP Server least-privilege Installed Package scopes. Keep a human approval step before destructive, send, run, or publish actions.
 
 ## Performance
 
@@ -29,7 +30,9 @@ Set cross-cutting production requirements for every Salesforce Marketing Cloud E
 - [Architecture skill](../../SKILL.md)
 - [Integration Reliability](../04_Integrations/INTEGRATION_RELIABILITY.md)
 - [Scheduled Data Pipelines](../06_Solution_Patterns/SCHEDULED_DATA_PIPELINES.md)
+- [MCP Server](../04_Integrations/MCP_SERVER.md)
 
 ## Official References
 
 - [API Integration Security](https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/api-security.html)
+- [Other Considerations for Using the MCP Server](https://developer.salesforce.com/docs/marketing/mce-mcp/guide/mce-mcp-considerations.html)

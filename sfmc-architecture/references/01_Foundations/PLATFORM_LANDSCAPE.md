@@ -15,6 +15,7 @@ SFMC is a collection of specialized services, not one uniform runtime:
 - **Contact Builder and Data Extensions:** customer data and relationships.
 - **MobileConnect and MobilePush:** channel-specific mobile activation.
 - **REST, SOAP, and WSProxy:** programmatic integration and object operations.
+- **MCP Server:** a Salesforce-hosted bridge that exposes SFMC API operations as tools to MCP-capable AI assistants, limited by Installed Package scopes.
 
 ## Principles
 
@@ -28,7 +29,9 @@ SFMC is a collection of specialized services, not one uniform runtime:
 - [Execution Context Catalog](EXECUTION_CONTEXT_CATALOG.md)
 - [Data, Identity, and Tenancy](DATA_IDENTITY_AND_TENANCY.md)
 - [Platform facts](../SFMC_PLATFORM_FACTS.md)
+- [MCP Server](../04_Integrations/MCP_SERVER.md)
 
 ## Official References
 
 - [Marketing Cloud Engagement API and programmatic language overview](https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/programmatic-content-overview.html)
+- [Use the MCP Server to Automate Content and Campaign Management](https://developer.salesforce.com/docs/marketing/mce-mcp/guide/mce-mcp.html)

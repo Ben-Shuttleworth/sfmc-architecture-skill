@@ -16,7 +16,8 @@ Provide the minimum release gate for production Salesforce Marketing Cloud Engag
 
 - [ ] Inputs are validated, authorized where required, and safely rendered or stored.
 - [ ] Secrets are protected and absent from code, URLs, content, and logs.
-- [ ] Least privilege is applied to users and Installed Packages.
+- [ ] Least privilege is applied to users and Installed Packages, including any MCP Server package.
+- [ ] Assets created or changed by an AI assistant through the MCP Server have been reviewed and tested like any other change.
 - [ ] Error responses conceal internal diagnostics and sensitive data.
 
 ## Reliability and performance
@@ -43,6 +44,7 @@ Go live only when unresolved exceptions have documented business owner acceptanc
 - [Observability and Logging](OBSERVABILITY_AND_LOGGING.md)
 - [Troubleshooting Guide](TROUBLESHOOTING_GUIDE.md)
 - [Document Conventions](../00_Governance/DOCUMENT_CONVENTIONS.md)
+- [MCP Server](../04_Integrations/MCP_SERVER.md)
 
 ## Official References
 

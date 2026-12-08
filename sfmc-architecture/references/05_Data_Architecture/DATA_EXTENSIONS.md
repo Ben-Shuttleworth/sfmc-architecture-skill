@@ -22,6 +22,7 @@ Every Data Extension documents its name, external key, owner, Business Unit, pur
 - [Data, Identity, and Tenancy](../01_Foundations/DATA_IDENTITY_AND_TENANCY.md)
 - [Contact and Subscriber Model](CONTACT_AND_SUBSCRIBER_MODEL.md)
 - [SQL Design Patterns](SQL_DESIGN_PATTERNS.md)
+- [MCP Server Tools: Data Extensions](../04_Integrations/MCP_SERVER_TOOLS.md#data-extensions)
 
 ## Official References
 

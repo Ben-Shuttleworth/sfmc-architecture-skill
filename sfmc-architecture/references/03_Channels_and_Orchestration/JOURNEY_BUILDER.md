@@ -22,6 +22,7 @@ Journey Builder coordinates customer lifecycle steps; it should not contain heav
 - [Event-Driven Journeys](../06_Solution_Patterns/EVENT_DRIVEN_JOURNEYS.md)
 - [Contact and Subscriber Model](../05_Data_Architecture/CONTACT_AND_SUBSCRIBER_MODEL.md)
 - [Execution Context Catalog](../01_Foundations/EXECUTION_CONTEXT_CATALOG.md)
+- [MCP Server Tools: Journeys](../04_Integrations/MCP_SERVER_TOOLS.md#journeys)
 
 ## Official References
 

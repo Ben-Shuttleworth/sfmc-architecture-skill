@@ -22,6 +22,7 @@ Use REST for supported external system-to-system operations. Each integration de
 - [Integration Reliability](INTEGRATION_RELIABILITY.md)
 - [API Integration Solutions](../06_Solution_Patterns/API_INTEGRATION_SOLUTIONS.md)
 - [Security, Performance, and Operations](../01_Foundations/SECURITY_PERFORMANCE_AND_OPERATIONS.md)
+- [MCP Server](MCP_SERVER.md) for AI-assisted use of SFMC APIs; it consumes the same API allocation
 
 ## Official References
 

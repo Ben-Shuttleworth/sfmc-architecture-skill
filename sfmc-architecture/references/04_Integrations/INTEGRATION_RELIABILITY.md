@@ -22,6 +22,7 @@ Every integration defines authentication, authorization, request schema, respons
 - [REST API](REST_API.md)
 - [SOAP and WSProxy](SOAP_AND_WSPROXY.md)
 - [API Integration Solutions](../06_Solution_Patterns/API_INTEGRATION_SOLUTIONS.md)
+- [MCP Server](MCP_SERVER.md)
 
 ## Official References
 
